@@ -1,0 +1,5 @@
+{
+  "name": "Reading Quiz App",
+  "description": "A quiz application to test reading comprehension based on passages and statements.",
+  "requestFramePermissions": []
+}
